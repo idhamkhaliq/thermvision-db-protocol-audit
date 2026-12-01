@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Verify package integrity only; no scientific inputs or calculations."""
 import hashlib
+import os
 from pathlib import Path, PurePosixPath
 import re
 import sys
@@ -15,14 +16,26 @@ def main():
         path = PurePosixPath(rel)
         if (not re.fullmatch(r"[0-9a-f]{64}", digest) or path.is_absolute()
                 or ".." in path.parts or "\\" in rel or str(path) != rel
-                or rel == MANIFEST or rel in expected):
+                or rel == MANIFEST or rel in expected or not path.parts
+                or path.parts[0] == ".git"):
             raise ValueError("Invalid manifest entry")
         expected[rel] = digest
     actual = set()
-    for path in ROOT.rglob("*"):
-        if path.is_symlink():
-            raise ValueError("Symlink not permitted")
-        if path.is_file():
+
+    def walk_error(exc):
+        raise exc
+
+    for directory, dirs, names in os.walk(ROOT, followlinks=False, onerror=walk_error):
+        base = Path(directory)
+        for name in dirs + names:
+            if (base / name).is_symlink():
+                raise ValueError("Symlink not permitted")
+        if base == ROOT and ".git" in dirs:
+            dirs.remove(".git")  # Exclude only root Git metadata, not package payload.
+        for name in names:
+            path = base / name
+            if not path.is_file():
+                raise ValueError("Non-regular file not permitted")
             rel = path.relative_to(ROOT).as_posix()
             if rel != MANIFEST:
                 actual.add(rel)
