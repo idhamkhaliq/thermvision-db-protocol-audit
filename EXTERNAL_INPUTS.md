@@ -1,0 +1,15 @@
+# External inputs and dependency boundaries (PRIVATE REVIEW)
+
+No dataset media, annotation tables, manifests with identity mappings, frame plans, embeddings, weights, results, or saved outputs are bundled. Obtain only through lawful access. No access grant or distribution permission is implied. Dataset source: https://doi.org/10.57967/hf/7026. The original audit records conflicting MIT metadata and CC BY-NC 4.0/nonredistribution text; actual accepted terms and permissions remain unresolved.
+
+## Isolated layout (not an execution instruction)
+The derivative uses `MyDrive/Paper1_Reproduction_Workspace/` as a separate root and `/content/paper1_repro_v03_*` for local scratch. It requires a workspace marker `.paper1_reproduction_workspace` containing `PAPER1_PRIVATE_REVIEW_V03` and a separate explicit authorization gate. These are safeguards against accidental execution, not permission to execute. Do not use symlinks or mount the historical archive as the workspace. Do not copy held inputs across accounts without authorization.
+
+## Stage-specific input requirements
+- ArcFace: four exact external files under `Paper1_Main_v1_0/locks/` (names and SHA256 in SOURCE_PROVENANCE.json and source); raw subject ZIPs in `raw_cache/ThermVision_DB/`; frozen `w600k_r50.onnx` in `model_cache/insightface/buffalo_l/`. Original checkpoint, raw archive and frame plan verification retained. No data or model included.
+- Confirmatory: exact archived extraction integrity report, embedding index, frame plan, and frozen embedding arrays under `Paper1_Main_v1_0/`. Requires historical hashes retained in source, including the PASS integrity report; a newly generated report is not interchangeable. Source-only package does not include fresh-runtime integrity notebook or data.
+- B2-G: exact final canonical manifest, bbox patch, visual QC decisions, and historical pre-outcome `annotation_candidates.csv` (loose or in original audit ZIP). Historical selected annotation SHA256 is enforced. Preserve uniqueness checks; duplicate matching copies can cause STOP.
+- AdaFace: exact safe state_dict under `Paper1_AdaFace_IR50_Freeze_v1/checkpoint/`, pinned AdaFace architecture source (commit and SHA256 in source), raw ZIPs, historical selection adapter, canonical manifest, geometry table, frame-plan provenance. No third-party code, state_dict, or data is bundled. Historical adapter may embed absolute paths; a new adapter hash may differ. Do not weaken the gates.
+
+## Environment
+See ENVIRONMENT_OBSERVED.json for allowlisted observed versions from original environment records. The extraction source pins ONNX Runtime GPU 1.23.2 and checks CUDA; AdaFace requires CUDA. OpenCV, Pillow, NumPy, pandas, PyTorch, scikit-learn, SciPy, requests, tqdm, matplotlib, Colab and system tools such as ffmpeg/nvidia-smi appear in the original code. Some versions and transitive dependencies are not pinned; no fresh installability or compatibility certification. The historical runtime is not asserted to remain available. Third-party source and weights require independent terms review.
