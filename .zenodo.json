@@ -1,0 +1,43 @@
+{
+  "title": "ThermVision-DB Protocol Sensitivity: Scientific Code and Aggregate Research Results",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Khaliq, Idham",
+      "orcid": "0009-0004-5214-5583",
+      "affiliation": "Universitas Ahmad Dahlan"
+    },
+    {
+      "name": "Uturestantix",
+      "orcid": "0000-0001-8321-8731",
+      "affiliation": "Universitas Cenderawasih"
+    },
+    {
+      "name": "Warokka, Ari",
+      "orcid": "0000-0003-2332-4780",
+      "affiliation": "Tongmyong University"
+    }
+  ],
+  "description": "Source-only scientific notebook derivatives and 12 frozen aggregate result tables for the ThermVision-DB evaluation audit. No dataset media, annotations, detailed identity-level records, embeddings, model weights, or third-party source code are redistributed. External inputs and compatible runtime are required; end-to-end replay has not been tested.",
+  "related_identifiers": [
+    {
+      "identifier": "10.57967/hf/7026",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.1016/j.dib.2026.112506",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "keywords": [
+    "synthetic thermal video",
+    "face recognition",
+    "evaluation protocols",
+    "reproducibility"
+  ],
+  "language": "eng"
+}

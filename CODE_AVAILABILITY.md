@@ -1,3 +1,0 @@
-# Code availability and limits
-
-The staged generic integrity checker is newly prepared, not the original execution notebook or historical result-verification script. The original release includes `scripts/verify_repository.py` and `scripts/verify_reported_results.py`; the latter depends on frozen condition summaries, identity-level outcomes and video-level geometry. It is intentionally omitted here, as are its inputs and embedded result constants. No equivalence or end-to-end reproduction is asserted. Original notebook availability remains unverified. Additional reviewer access is conditional on actual availability and applicable rights; no promise of access is made.

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these materials, cite the version-specific Zenodo DOI when issued."
+title: "ThermVision-DB Protocol Sensitivity: Scientific Code and Aggregate Research Results"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Khaliq
+    given-names: Idham
+    orcid: https://orcid.org/0009-0004-5214-5583
+    affiliation: Universitas Ahmad Dahlan
+  - name: Uturestantix
+    orcid: https://orcid.org/0000-0001-8321-8731
+    affiliation: Universitas Cenderawasih
+  - family-names: Warokka
+    given-names: Ari
+    orcid: https://orcid.org/0000-0003-2332-4780
+    affiliation: Tongmyong University
+repository-code: https://github.com/idhamkhaliq/thermvision-db-protocol-audit

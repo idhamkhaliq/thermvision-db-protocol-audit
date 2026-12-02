@@ -1,11 +1,23 @@
-# ThermVision-DB Evaluation Audit: software-only staging candidate v0.2
+# ThermVision-DB protocol-sensitivity evaluation audit
 
-PRIVATE REVIEW ONLY - not a release, not a replacement DOI, and not a scientific reproduction package. Updated 2026-12-02.
+Companion materials for **Protocol Sensitivity in Synthetic Thermal Video Face Recognition: An Evaluation Audit of ThermVision-DB**.
 
-This candidate contains a generic package-integrity checker and scope documentation only. It does not verify scientific results, execute recognition, reproduce statistical tests, or regenerate embeddings. No research data, derived outputs, annotations, identity mappings, pretrained weights or original notebooks are included. No dependency installation is required for the integrity checker (Python 3.9+ standard library).
+Authors: Idham Khaliq; Uturestantix; Ari Warokka. Correspondence: 2508048015@webmail.uad.ac.id.
 
-From the extracted candidate root or an ordinary clean Git clone, run `python scripts/verify_package.py` to check the staged file list and SHA256 values. Only the root .git directory is excluded; extra payload, missing files, and symlinks are rejected. Linked worktrees with a .git file are not supported. A pass verifies this package's bytes, not the accuracy of the paper or any historical archive.
+## Contents
+- `notebooks/`: four source-only archival derivatives for ArcFace frozen embedding extraction, confirmatory analysis, B2-G geometry and AdaFace secondary-probe robustness.
+- `results/`: 12 byte-identical frozen aggregate CSVs (64 summary records, not inferential sample size), with interpretation and attribution notes.
+- `EXTERNAL_INPUTS.md`, `ENVIRONMENT_OBSERVED.json`, `SOURCE_PROVENANCE.json`: prerequisites, observed environment and provenance.
+- `SHA256SUMS.txt` and `scripts/verify_package.py`: integrity of this exact snapshot only. Run `python scripts/verify_package.py` from an unmodified extracted package or checkout.
 
-Historical release v0.1.0 and its DOI 10.5281/zenodo.22974338 are distinct artifacts; concept DOI 10.5281/zenodo.22974337. Do not describe the old release as restricted unless independently verified. External archival copies may persist. This candidate is not publicly deposited. The original manuscript and scientific results remain frozen.
+## Dataset and upstream models
+ThermVision-DB is a third-party benchmark. Cite Farooq, Shariff and Corcoran (2026), https://doi.org/10.1016/j.dib.2026.112506, and obtain the dataset from https://doi.org/10.57967/hf/7026 under provider terms. No raw media, annotations, frame plan, identity-level tables, embeddings, pretrained weights or third-party model source are distributed here. Obtain required upstream materials independently. See LICENSE_SCOPE.md.
 
-Software ownership and the proposed license scope must be reviewed before any publication. No public release is authorized.
+## Scope and interpretation
+The fixed study contains 50 synthetic identities, 100 videos and 30,200 frames; identity is the inferential unit. No recognition fitting on ThermVision-DB. Crop expansion 1.20; B16 primary, B8/B32 sensitivity; seed 20260920; 20 C2 draws. Exactly three primary tests; 100,000 Monte Carlo samples with +1 correction; 10,000 identity bootstrap replicates. Same-sequence construction is easier, not automatically conventional leakage. B2 is a context/background proxy, not pure background or causal proof. C2 closeness is not equivalence. Two fixed probes support directional robustness, not causal model comparison. No external validity on real sensors, humans, independent sessions or future identities.
+
+## Reproduction boundaries
+This package supports source inspection and checking exported summaries. It is not a standalone end-to-end replication: historical external inputs, checkpoints, integrity records, and a compatible runtime are required; not every dependency version is pinned. The original execution guards are retained. Notebook code was not executed in assembling this snapshot, and behavioral equivalence or replay is not certified. Do not bypass hash gates or claim new outputs are historical evidence. The package verifier checks bytes, not scientific validity.
+
+## Citation
+Cite the version-specific Zenodo DOI once issued for the new GitHub repository release. No DOI or published journal status is asserted in this candidate. Historical archives are separate.

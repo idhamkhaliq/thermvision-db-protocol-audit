@@ -1,0 +1,249 @@
+{
+  "status": "Source-only archival derivative; scientific execution NOT_EXECUTED. Public metadata minimized; candidate not an issued release.",
+  "source_checkpoint": "v0.7",
+  "sources": [
+    {
+      "role": "arcface",
+      "source_filename": "Paper1_Main_Frozen_Embedding_Extraction_v1_1.ipynb",
+      "original_saved_sha256": "68ef47a2f66f5383ea82c7c0765c0e27e44e8e66821d999bc2a27faeb6351de6",
+      "original_source_fingerprint": "80a77e52c27b6b13bd7953dbe4186eb926c98a549266386aec1bdf691204a6a5",
+      "derivative_sha256": "79dc5babd22f11106633ffc9a766f4718bfe46db1b5302bfe04f430bb3be2129",
+      "derivative_source_fingerprint": "769eabdb0d87a32192ee6aa8dc8f7095827f7929632577ba9253d43a366871b2",
+      "code_cells": 13,
+      "changed_cells": [
+        {
+          "original_cell_index": 0,
+          "type": "markdown",
+          "reason": "review-only label",
+          "original_source_sha256": "dfffc7a5a0cd12a56c9072e342d601b0ac15221a9324f802b4e02458e5442e5d",
+          "new_source_sha256": "885899db7e1d3154b2e12f73bc8ea82945a3297bb5593ab0a886968fe538452d"
+        },
+        {
+          "original_cell_index": 2,
+          "type": "code",
+          "reason": "execution interlock; isolated workspace and scratch path",
+          "original_source_sha256": "e81b8f9550144cc0afd7c463a063b4fe84df3c644f9412e3c799ee9d89e1d786",
+          "new_source_sha256": "f65a509f83eb70382c36899799c7b88d7182d3f9eaa24980ef8acd6b3fe172d3"
+        },
+        {
+          "original_cell_index": 4,
+          "type": "code",
+          "reason": "externalize four locked inputs; retain exact byte-hash gates",
+          "original_source_sha256": "23d71af79d493d5f544baa886f09b9328f1278344a53d917868048d8b1d2580f",
+          "new_source_sha256": "c6b580b53148ca66ceeef8c15f1eb5e4a0586c1140f90ca3b5eb52d3fb03c2c4"
+        }
+      ],
+      "review_derivative_path": "notebooks/Paper1_Main_Frozen_Embedding_Extraction_v1_1_SOURCE_REVIEW_v0.3.ipynb",
+      "release_candidate_path": "notebooks/Paper1_Main_Frozen_Embedding_Extraction_v1_1_SOURCE.ipynb",
+      "release_candidate_sha256": "311d345668bc515d9152c60d22bad1ec6ce8655973f3789c5335112c41605f81"
+    },
+    {
+      "role": "confirmatory",
+      "source_filename": "Paper1_Confirmatory_Analysis_v1_1_TECHNICAL_PATCH.ipynb",
+      "original_saved_sha256": "084c425c80733a2e3a2615234f07417ce08c909e47958c256b6095f993df6095",
+      "original_source_fingerprint": "d38d437434ea0736410b1d44ef2dae86d5826cbbbb48511498c968df2f282b41",
+      "derivative_sha256": "51d4b0a950d42bb7619f9162f2382c6d402af0b6863c76720f59163ebebfe97f",
+      "derivative_source_fingerprint": "024650f4e115b57e0b51db80c62061a2461e52615889be62ea13cc9b7e14d79f",
+      "code_cells": 21,
+      "changed_cells": [
+        {
+          "original_cell_index": 0,
+          "type": "markdown",
+          "reason": "review-only label",
+          "original_source_sha256": "24eb1caf22db45a87a413ad9e9819495503451d31a1cc501656e4b4728862c0c",
+          "new_source_sha256": "9ed6d21e4f5e9469d72b5e5c39724665015e353a3a6677c15f17e1f479062ddb"
+        },
+        {
+          "original_cell_index": 1,
+          "type": "code",
+          "reason": "execution interlock; isolated workspace",
+          "original_source_sha256": "aa76020b08fce285b887a7fd9a748e417f3cb8aaa7d70690cdcf64a6743e003d",
+          "new_source_sha256": "82e8108f944d54c6f41ee55c96922d7658320780e047ba02c63b9de3ea183f50"
+        },
+        {
+          "original_cell_index": 2,
+          "type": "code",
+          "reason": "workspace marker",
+          "original_source_sha256": "3fd93b8e70e0e8fdb7f86f88e9016cba72b2debb773c579661713b505e526a89",
+          "new_source_sha256": "3619c3b820c3317bb7f5bcd5fccb9e286ccc28690c575b9b3152fbcb397cf3c6"
+        }
+      ],
+      "review_derivative_path": "notebooks/Paper1_Confirmatory_Analysis_v1_1_TECHNICAL_PATCH_SOURCE_REVIEW_v0.3.ipynb",
+      "release_candidate_path": "notebooks/Paper1_Confirmatory_Analysis_v1_1_TECHNICAL_PATCH_SOURCE.ipynb",
+      "release_candidate_sha256": "185a22f8fe4d320df2b7cad9704749dad20dc6ef43f7cf2b5befeb9e14faa4a1"
+    },
+    {
+      "role": "b2g",
+      "source_filename": "Paper1_B2G_Defensive_Completion_v2_PROVENANCE_RECOVERY.ipynb",
+      "original_saved_sha256": "d5d318c4b7727501d34d511b5f1a2f40dc644bbf33e9b65e5cb6dad7c507fc80",
+      "original_source_fingerprint": "48d5b31f4fe1516a17e42baab3e95f957232b0a9b1aeac533b9bc30f25810fa0",
+      "derivative_sha256": "9bf8d7d6927006589661bef5af2755567790fd523339d6909966383b35c99778",
+      "derivative_source_fingerprint": "ce4a543302eff8b097567f4e0d060a797bef91e2e11ef26fb83800a7737dc46a",
+      "code_cells": 9,
+      "changed_cells": [
+        {
+          "original_cell_index": 0,
+          "type": "markdown",
+          "reason": "review-only label",
+          "original_source_sha256": "618038140e70450349a222b1c814a307e8912ae93ee8abe114d9fe5c61964fcc",
+          "new_source_sha256": "252baabd16b794ecf7c7870b27edfdcb3dc73054dca9f137376779edbb18f86b"
+        },
+        {
+          "original_cell_index": 1,
+          "type": "code",
+          "reason": "execution interlock; isolated workspace",
+          "original_source_sha256": "c1b2ebc2b4667c470f89813e2fae7de3d79ab228cac8c12ec34e83d40b8461ba",
+          "new_source_sha256": "89bcdd44dcf5b3e8e0f41a8242c6f900f80878db3c31e26b9a9d3d822a1db829"
+        },
+        {
+          "original_cell_index": 2,
+          "type": "code",
+          "reason": "workspace marker",
+          "original_source_sha256": "d2c8aee94d9df9ce48d735b455c8f61871b203edc328deef23fc273630c91348",
+          "new_source_sha256": "7fa5eb53e4c21375cf0edead59c01be4203a3f11994a17054cdf07cc11981866"
+        },
+        {
+          "original_cell_index": 4,
+          "type": "code",
+          "reason": "generic path in diagnostic",
+          "original_source_sha256": "81269ffebc02316f55348d9b5a2724c8d0a421f8facdf446b01fe328f8590e3f",
+          "new_source_sha256": "4f19c59676fe212fba2025f93dc7d31ebfb9cfd77890b52308814335ed3d21fa"
+        },
+        {
+          "original_cell_index": 5,
+          "type": "code",
+          "reason": "verify historical annotation hash before geometry reconstruction",
+          "original_source_sha256": "e080871f41e12980e6b3e5c164ce22b4c95e1b936e717c46e4cf770645e72f0a",
+          "new_source_sha256": "6bede1696328a474c6a6d7ca8213de9c620dd9ffcc86487fb88c072014ac5f50"
+        },
+        {
+          "original_cell_index": 10,
+          "type": "markdown",
+          "reason": "internal workflow wording",
+          "original_source_sha256": "a213012b6b4aeb7e2e062a91899af3b5f92a3833f67d220973d365311caead0b",
+          "new_source_sha256": "4d3e08f4a02f27ffe750eea443e0f96c0e1c3d4d812bb860bee8a5c9884396ac"
+        }
+      ],
+      "review_derivative_path": "notebooks/Paper1_B2G_Defensive_Completion_v2_PROVENANCE_RECOVERY_SOURCE_REVIEW_v0.3.ipynb",
+      "release_candidate_path": "notebooks/Paper1_B2G_Defensive_Completion_v2_PROVENANCE_RECOVERY_SOURCE.ipynb",
+      "release_candidate_sha256": "58f4f011c9166e8cbdbe3b23de4b959886b4174c93ac62ea3ccff57ef8bf819a"
+    },
+    {
+      "role": "adaface",
+      "source_filename": "Paper1_Robustness_E_AdaFace_IR50_v1_1_TECHNICAL_PATCH.ipynb",
+      "original_saved_sha256": "e46ac7ddc1c5505ff3c48f8becbbc942db1597c4496fb14ac2a3f3494bcfcaa7",
+      "original_source_fingerprint": "e9207b7bd467bc48f57064558d507babdfe185f54f372a34f476f141a37cbefb",
+      "derivative_sha256": "03d4fab7712296430b2ddc1b4e29fb6918d8d6a94e264055802860bedb908ff6",
+      "derivative_source_fingerprint": "1a48a9168025b52befbefc37356dbda252b44642dec84c77a3493c5a38718c07",
+      "code_cells": 16,
+      "changed_cells": [
+        {
+          "original_cell_index": 0,
+          "type": "markdown",
+          "reason": "review-only label",
+          "original_source_sha256": "faf1bc978086a03609c7daf0893c6323cf67961cdd1da8d4f0b1067d46888a19",
+          "new_source_sha256": "028ed894453fe51e1f95bf3d2c6c860e191b0ea31a8c8f2791347e3f655e7633"
+        },
+        {
+          "original_cell_index": 1,
+          "type": "code",
+          "reason": "execution interlock; isolated workspace",
+          "original_source_sha256": "fe3fbbd32df29b2b817ab4fa1cd3faabf55b301747ee92cdcd6e2052661717d0",
+          "new_source_sha256": "e7c4e8777c15a03d6fecb6b322400d0d162d68c1a79662663e7cb05d1974d598"
+        },
+        {
+          "original_cell_index": 2,
+          "type": "code",
+          "reason": "workspace marker",
+          "original_source_sha256": "6d44eb2cd13815cb811c14be788b9ac55a155d390e2a04cb201dc6de825d94f2",
+          "new_source_sha256": "16ef959bf546a88fac46e5a8e835ee1b2d2e3304dfc6d7ca97bc78ebb67eca45"
+        },
+        {
+          "original_cell_index": 4,
+          "type": "code",
+          "reason": "verify pinned source bytes before import",
+          "original_source_sha256": "ad6351e19de69c867c181b871b53ca772dca20fc3b74fd069771382dac0e07d3",
+          "new_source_sha256": "eec1813c6619a824577b92eb4d6f60816d00beb5c32ef17756aa6abe60677f21"
+        },
+        {
+          "original_cell_index": 18,
+          "type": "markdown",
+          "reason": "internal workflow wording",
+          "original_source_sha256": "1df294619b57dad9250e90a0532fd3f09baea595a9c24694eec164044dd4c1f6",
+          "new_source_sha256": "49d46b38d066e63fdf74afc48b45f95f840916727141f9834e4b62750ae83341"
+        }
+      ],
+      "review_derivative_path": "notebooks/Paper1_Robustness_E_AdaFace_IR50_v1_1_TECHNICAL_PATCH_SOURCE_REVIEW_v0.3.ipynb",
+      "release_candidate_path": "notebooks/Paper1_Robustness_E_AdaFace_IR50_v1_1_TECHNICAL_PATCH_SOURCE.ipynb",
+      "release_candidate_sha256": "4a94b1de15cc2b82592181912a62378de20c630c6994b96186469d96204cc797"
+    }
+  ],
+  "externalized_inputs": [
+    {
+      "filename": "Paper1_Experiment_Config_v1_0_LOCKED.json",
+      "size": 9056,
+      "sha256": "37eca5822b2f05ace396b45c35f0f8e759943caac6cd56106533694393558090"
+    },
+    {
+      "filename": "canonical_manifest_v1_final.csv",
+      "size": 60035,
+      "sha256": "04dfceccff2adff2ed3a40ea9cd1096d57e03c11e8f05bdbbd69121c81bd9eaf"
+    },
+    {
+      "filename": "bbox_patch_v1_final.csv",
+      "size": 60258,
+      "sha256": "b63a2b480bf18059ed83741150b7ce560c1d07f9acb84623d0e23b42e65ebafe"
+    },
+    {
+      "filename": "visual_qc_decisions_final.csv",
+      "size": 11889,
+      "sha256": "fe043ad0b2405a1323f5d6464065ce31d3b28eb5400d4a046e59d44982aa4f4d"
+    }
+  ],
+  "code_cells": 59,
+  "unchanged_code_cells": 48,
+  "changed_code_cells": 11,
+  "comparison_scope": "saved Colab source, not historical generated notebook bytes",
+  "release_candidate_changes": [
+    {
+      "path": "notebooks/Paper1_B2G_Defensive_Completion_v2_PROVENANCE_RECOVERY_SOURCE.ipynb",
+      "cell": 0,
+      "type": "markdown",
+      "prior_source_sha256": "252baabd16b794ecf7c7870b27edfdcb3dc73054dca9f137376779edbb18f86b",
+      "new_source_sha256": "9482c6276d53624ef697f58f2f9606f7800d1c923199bdce408096b398932f2c",
+      "reason": "archival label / generic illustrative identifiers / locked B2 terminology (markdown or comments only)"
+    },
+    {
+      "path": "notebooks/Paper1_Confirmatory_Analysis_v1_1_TECHNICAL_PATCH_SOURCE.ipynb",
+      "cell": 0,
+      "type": "markdown",
+      "prior_source_sha256": "9ed6d21e4f5e9469d72b5e5c39724665015e353a3a6677c15f17e1f479062ddb",
+      "new_source_sha256": "5d9cae77c7c54c6f51c67a86f2fd91e26d1ebd1a55b696237dd8b816c8bc1b42",
+      "reason": "archival label / generic illustrative identifiers / locked B2 terminology (markdown or comments only)"
+    },
+    {
+      "path": "notebooks/Paper1_Main_Frozen_Embedding_Extraction_v1_1_SOURCE.ipynb",
+      "cell": 0,
+      "type": "markdown",
+      "prior_source_sha256": "885899db7e1d3154b2e12f73bc8ea82945a3297bb5593ab0a886968fe538452d",
+      "new_source_sha256": "b4df60735045417fe024b2fd5e673c5dc6e4caefca2c770b4f5fce4dbc0bd388",
+      "reason": "archival label / generic illustrative identifiers / locked B2 terminology (markdown or comments only)"
+    },
+    {
+      "path": "notebooks/Paper1_Robustness_E_AdaFace_IR50_v1_1_TECHNICAL_PATCH_SOURCE.ipynb",
+      "cell": 0,
+      "type": "markdown",
+      "prior_source_sha256": "028ed894453fe51e1f95bf3d2c6c860e191b0ea31a8c8f2791347e3f655e7633",
+      "new_source_sha256": "24fa695fc42829a944890efdb00bf8c12e1f4f144c3d96b57fbe24bcfa9c3c4e",
+      "reason": "archival label / generic illustrative identifiers / locked B2 terminology (markdown or comments only)"
+    },
+    {
+      "path": "notebooks/Paper1_Robustness_E_AdaFace_IR50_v1_1_TECHNICAL_PATCH_SOURCE.ipynb",
+      "cell": 5,
+      "type": "code",
+      "prior_source_sha256": "51ed5be727db237d6b036fb8041319b0cb5a793c5bb94cfb63df214e1e8bd6e6",
+      "new_source_sha256": "961b2bfdcdbfea812be01130df4358540d2b359940c5f93e7a4342481bb9f2ad",
+      "reason": "archival label / generic illustrative identifiers / locked B2 terminology (markdown or comments only)"
+    }
+  ]
+}
